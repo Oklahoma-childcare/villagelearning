@@ -1,0 +1,6 @@
+[
+ {"name":"Infants","age":"0–11 months","icon":"infant","description":"Ask about feeding, rest and individual care routines for your youngest child."},
+ {"name":"Toddlers","age":"12–23 months","icon":"blocks","description":"Find out about daily care, exploration and routines for growing toddlers."},
+ {"name":"Preschool","age":"2–4 years","icon":"book","description":"Ask about early learning, activities and classroom schedules for preschool-age children."},
+ {"name":"School-age","age":"5 years and older","icon":"bag","description":"Contact the center about school-age care, schedules and current age limits."}
+]
